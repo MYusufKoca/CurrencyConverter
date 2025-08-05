@@ -1,4 +1,4 @@
-# Currency Converter 💱📲
+# Currency Converter 
 
 Bu iOS uygulaması, döviz kurlarını güncel olarak gösteren bir para birimi çeviricidir. Kullanıcı, güncel kurları API üzerinden çekerek bir para birimini başka bir para birimine dönüştürebilir.
 
